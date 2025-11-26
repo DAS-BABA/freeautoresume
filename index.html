@@ -1275,14 +1275,19 @@
                             <div className="bg-blue-600 text-white p-1.5 rounded-md shadow-sm">
                                 <Icons.FileText size={24} />
                             </div>
-                            <div className="text-xl font-black tracking-tight flex items-center">
-                                <span className="text-blue-700">FREE</span>
-                                <span className="text-black">AUTO</span>
-                                <span className="text-blue-700">RESUME</span>
+                            <div className="flex flex-col sm:flex-row items-start sm:items-center gap-1 sm:gap-2">
+                                <div className="text-xl font-black tracking-tight flex items-center">
+                                    <span className="text-blue-700">FREE</span>
+                                    <span className="text-black">AUTO</span>
+                                    <span className="text-blue-700">RESUME</span>
+                                </div>
+                                <div className="text-xs text-gray-500 font-medium ml-0 sm:ml-2">
+                                    by Saumil Prajapati
+                                </div>
                             </div>
                         </div>
                         <div className="hidden md:flex text-sm text-gray-500 font-medium">
-                            BY SAUMIL PRAJAPATI
+                            {/* Removed duplicate name */}
                         </div>
                     </header>
 
